@@ -1,0 +1,5 @@
+__pychace__/
+*.py[code]
+.venv/
+.env
+.vscode/
